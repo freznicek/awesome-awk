@@ -66,7 +66,7 @@ A curated list of awesome AWK frameworks, libraries, software and resources.
  * [Translate Shell gawk command-line translator powered by Google, Bing, Yandex and Apertium online translators](https://www.soimort.org/translate-shell/)
  * [aho — a git implementation in awk](https://github.com/djanderson/aho)
  * [awkraycaster — pseudo-3D game inspired by the classic Wolfenstein 3D and Doom](https://github.com/TheMozg/awk-raycaster)
-
+ * [Applying style to your terminal session with awk: CSS style!](https://github.com/doekman/awkcss)
 
 # [AWK implementations](https://en.wikipedia.org/wiki/AWK#Versions_and_implementations)
  * [one true awk](https://github.com/onetrueawk/awk)
