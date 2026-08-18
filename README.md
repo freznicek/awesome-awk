@@ -74,6 +74,6 @@ A curated list of awesome AWK frameworks, libraries, software and resources.
  * [mawk](http://invisible-island.net/mawk/mawk.html) ([source-code](https://github.com/ThomasDickey))
  * [goawk](https://github.com/benhoyt/goawk)
  * [BusyBox awk](https://www.busybox.net/) implementation ([source-code](https://git.busybox.net/busybox))
- * [jawk](http://jawk.sourceforge.net/)
+ * [jawk](https://jawk.io/) ([source-code](https://github.com/jawkio/jawk))
  * [pawk](https://github.com/jasontrigg0/pawk)
  * [bioawk](https://github.com/lh3/bioawk)
